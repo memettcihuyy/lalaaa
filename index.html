@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Lalaaa 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--maroon:#7a1f2b;--pink:#f6b6c1;--cream:#fff4e6;--ink:#3a2a2a}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Poppins,system-ui;background:linear-gradient(180deg,var(--cream),#fff);color:var(--ink);overflow-x:hidden}
+    .heart{position:fixed;bottom:-10vh;font-size:16px;opacity:.25;animation:floatUp linear infinite;pointer-events:none}
+    @keyframes floatUp{to{transform:translateY(-120vh) translateX(5vw);opacity:0}}
+    header{min-height:100vh;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(60% 60% at 50% 40%, #ffe2e7, var(--cream))}
+    .gate{max-width:760px;background:#ffffffcc;backdrop-filter:blur(8px);border-radius:28px;padding:40px 30px;box-shadow:0 30px 80px rgba(0,0,0,.12);animation:enter .9s ease forwards}
+    @keyframes enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+    .gate h1{font-family:"Playfair Display",serif;color:var(--maroon);margin:0 0 10px}
+    .gate p{opacity:.85}
+    .btn{display:inline-flex;gap:10px;align-items:center;background:linear-gradient(135deg,var(--maroon),#a02c3a);color:#fff;border:none;border-radius:999px;padding:14px 22px;font-weight:500;cursor:pointer;box-shadow:0 10px 24px rgba(122,31,43,.35);transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(122,31,43,.45)}
+    main{max-width:980px;margin:auto;padding:64px 20px;display:none}
+    section{margin:90px 0}
+    .card{background:#fff;border-radius:24px;padding:30px;box-shadow:0 18px 50px rgba(0,0,0,.08)}
+    .title{font-family:"Playfair Display",serif;color:var(--maroon);font-size:30px;margin:0 0 8px}
+    .subtitle{opacity:.7;margin-bottom:18px}
+    .timeline{position:relative;padding-left:28px}
+    .timeline::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:linear-gradient(var(--pink),transparent)}
+    .moment{position:relative;margin:18px 0;padding-left:18px}
+    .moment::before{content:"";position:absolute;left:-4px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--maroon)}
+    .chips{display:flex;flex-wrap:wrap;gap:10px}
+    .chip{background:#fff7f8;border:1px dashed var(--pink);padding:10px 14px;border-radius:999px;font-size:14px}
+    .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .note{background:linear-gradient(180deg,#fff,#fff6f7);border-radius:16px;padding:16px;transition:.15s}
+    .note:hover{transform:rotate(-1deg) scale(1.02)}
+    .reveal{opacity:0;transform:translateY(16px);transition:.6s}
+    .reveal.show{opacity:1;transform:none}
+    .lock{text-align:center}
+    .secret{display:none;margin-top:18px}
+    footer{text-align:center;opacity:.6;padding:40px 0}
+    /* FOTO KENANGAN */
+.memory-photos{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:12px;
+  margin-bottom:20px;
+}
+
+.memory-photos img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:16px;
+  box-shadow:0 10px 24px rgba(0,0,0,.15);
+  transition:.3s;
+}
+/* FADE IN FOTO */
+.memory-photos img{
+  opacity:0;
+  animation:fadeIn 1s ease forwards;
+}
+
+.memory-photos img:nth-child(2){animation-delay:.2s}
+.memory-photos img:nth-child(3){animation-delay:.4s}
+.memory-photos img:nth-child(4){animation-delay:.6s}
+.memory-photos img:nth-child(5){animation-delay:.8s}
+.memory-photos img:nth-child(6){animation-delay:1s}
+.memory-photos img:nth-child(7){animation-delay:1.2s}
+.memory-photos img:nth-child(8){animation-delay:1.4s}
+.memory-photos img:nth-child(9){animation-delay:1.6s}
+.memory-photos img:nth-child(10){animation-delay:1.8s}
+.memory-photos img:nth-child(11){animation-delay:2s}
+.memory-photos img:nth-child(12){animation-delay:2.2s}
+
+@keyframes fadeIn{
+  to{opacity:1}
+}
+  </style>
+</head>
+
+<body>
+
+<!-- MUSIK (TAMBAHAN SAJA) -->
+<audio id="bgm" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+for(let i=0;i<22;i++){
+  const h=document.createElement('div');
+  h.className='heart';
+  h.textContent=['💗','💖','💘','💝'][i%4];
+  h.style.left=Math.random()*100+'vw';
+  h.style.animationDuration=(14+Math.random()*14)+'s';
+  h.style.fontSize=(14+Math.random()*14)+'px';
+  document.body.appendChild(h)
+}
+</script>
+
+<header id="gate">
+  <div class="gate">
+    <h1>Hai, Sayang ✨</h1>
+    <p>Ini bukan sekadar ucapan. Ini ruang kecil yang kubuat khusus untukmu. Dibuka pelan-pelan ya sayang.</p>
+    <button class="btn" onclick="enter()">Masuk pelan-pelan 💌</button>
+  </div>
+</header>
+
+<main id="content">
+  <section class="reveal">
+    <div class="card">
+      <h2 class="title">Perjalanan Kita</h2>
+      <p class="subtitle">Jujur, hangat, tanpa dibuat-buat.</p>
+      <div class="timeline">
+        <div class="moment"><h4>Pertama Kenal</h4><p>Awalnya biasa saja. Lalu entah sejak kapan, kamu mulai jadi hal yang selalu aku tunggu.</p></div>
+        <div class="moment"><h4>Mulai Nyaman</h4><p>Obrolan sederhana, tawa receh, dan diam yang ternyata ngga canggung.</p></div>
+        <div class="moment"><h4>Sekarang</h4><p>Kita masih belajar. Ngga sempurna, tapi nyata. Dan itu cukup.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="card">
+      <h2 class="title">Hal-hal Kecil yang Kurindukan</h2>
+      <div class="chips">
+        <span class="chip">cara kamu ketawa</span>
+        <span class="chip">kebiasaan kamu yang unik dan lucu</span>
+        <span class="chip">diam bareng tanpa canggung</span>
+        <span class="chip">humor receh kita</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="card">
+      <h2 class="title">Catatan Kecil Tentang Kamu</h2>
+      <div class="notes">
+        <div class="note">Kamu bikin hari biasa jadi terasa lebih ringan.</div>
+        <div class="note">Kamu perhatian, bahkan saat ngga banyak bicara.</div>
+        <div class="note">Kamu lucu—setiap hariii.</div>
+        <div class="note">Bersamamu, aku pengin jadi versi diri yang lebih baik.</div>
+      </div>
+    </div>
+  </section>
+<section class="reveal">
+  <div class="card">
+    <h2 class="title">Tentang Kamu di Mataku</h2>
+    <p class="subtitle">Bukan versi sempurna—versi jujur.</p>
+    <p>
+      Kamu itu bukan orang yang selalu tahu harus berkata apa,
+      tapi entah kenapa selalu tahu caranya bikin aku tenang.
+      Dari caramu merespons hal kecil, dari caramu hadir tanpa ribut,
+      aku belajar kalau nyaman itu ngga perlu ramai.
+    </p>
+    <p>
+      Ada hari di mana kamu capek, ada hari di mana aku juga ngga baik-baik saja.
+      Tapi sejauh ini, kita tetap memilih buat tinggal.
+      Dan buatku, itu bukan hal sepele.
+    </p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="card">
+    <h2 class="title">Hari-hari Kecil yang Pernah Kita Lewati</h2>
+    <p class="subtitle">Mungkin kelihatan biasa, tapi berarti.</p>
+    <ul style="line-height:1.8;padding-left:18px">
+      <li>Hari di mana obrolan random berubah jadi panjang.</li>
+      <li>Momen capek tapi tetap saling nyari.</li>
+      <li>Tawa kecil yang ngga direncanakan.</li>
+      <li>Diam yang ngga bikin asing.</li>
+    </ul>
+    <p>
+      Ngga semuanya indah, tapi semuanya nyata.
+      Dan aku lebih milih nyata daripada sempurna.
+    </p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="card">
+    <h2 class="title">Kalau Nanti Capek</h2>
+    <p class="subtitle">Baca bagian ini pelan-pelan ya.</p>
+    <p>
+      Kalau suatu hari kamu capek sama dunia,
+      capek sama keadaan, atau bahkan capek sama aku,
+      semoga kamu ingat satu hal:
+      kamu ngga sendirian ngelewatin itu.
+    </p>
+    <p>
+      Kita boleh lelah, boleh diam sebentar,
+      tapi ngga harus saling ninggalin.
+      Pelan-pelan aja. Aku di sini.
+    </p>
+  </div>
+</section>
+  <section class="reveal">
+    <div class="card lock">
+      <h2 class="title">Satu Kejutan Terakhir</h2>
+      <p class="subtitle">Petunjuk kecil: tekan tombolnya 😉</p>
+      <button class="btn" id="secretBtn">Buka Rahasianya 🔐</button>
+      <div class="secret" id="secret">
+
+  <div class="memory-photos">
+  <img src="foto1.jpg" alt="Kenangan 1">
+  <img src="foto2.jpg" alt="Kenangan 2">
+  <img src="foto3.jpg" alt="Kenangan 3">
+  <img src="foto4.jpg" alt="Kenangan 4">
+  <img src="foto5.jpg" alt="Kenangan 5">
+  <img src="foto6.jpg" alt="Kenangan 6">
+  <img src="foto7.jpg" alt="Kenangan 7">
+  <img src="foto8.jpg" alt="Kenangan 8">
+  <img src="foto9.jpg" alt="Kenangan 9">
+  <img src="foto10.jpg" alt="Kenangan 10">
+  <img src="foto11.jpg" alt="Kenangan 11">
+  <img src="foto12.jpg" alt="Kenangan 12">
+</div>
+
+
+  <p>
+    Terima kasih sudah hadir di hidupku.
+    Untuk semua sabar, tawa, dan usaha kecil
+    yang sering ngga kelihatan
+    tapi selalu terasa.
+  </p>
+  <p>
+   Kalau suatu hari kamu ragu,
+   semoga halaman ini jadi pengingat
+   kalau pernah ada seseorang
+   yang milih kamu dengan sepenuh hati.
+  </p>
+
+  <p><b>Happy Valentine’s Day.</b> 🤍</p>
+
+</div>
+
+    </div>
+  </section>
+</main>
+
+<footer>Dibuat dengan penuh rasa — hanya untuk lalaaa💕</footer>
+
+<script>
+function enter(){
+  document.getElementById('gate').style.display='none';
+  document.getElementById('content').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+
+  const music = document.getElementById('bgm');
+  music.volume = 0.35;
+  music.play().catch(()=>{});
+}
+
+const reveals=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')),{threshold:.15});
+reveals.forEach(r=>io.observe(r));
+
+document.getElementById('secretBtn').onclick=()=>document.getElementById('secret').style.display='block'
+</script>
+
+</body>
+</html>
